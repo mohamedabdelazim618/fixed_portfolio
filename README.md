@@ -2,7 +2,7 @@
 
 A personal portfolio website showcasing my projects, skills, and background as a junior full-stack developer based in Bahrain.
 
-🔗 **Live Demo:** [https://mohammed-portfolio-b92d9b.netlify.app/](https://mohammed-portfolio-b92d9b.netlify.app/)  
+🔗 **Live Demo:** [https://mohammed-portfolio-7863bd.netlify.app/](https://mohammed-portfolio-b92d9b.netlify.app/)  
 📧 **Contact:** mohamed.moaz.nasr@gmail.com  
 🐙 **GitHub:** [mohamedabdelazim618](https://github.com/mohamedabdelazim618)
 
